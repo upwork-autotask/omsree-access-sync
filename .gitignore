@@ -1,0 +1,20 @@
+# Never commit the Access database or any local DB copies
+data/*
+!data/.gitkeep
+*.accdb
+*.mdb
+*.laccdb
+*.ldb
+
+# Secrets
+.env
+*.pfx
+
+# Python / agent
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated schema dumps that may contain sample data
+analysis/raw/
